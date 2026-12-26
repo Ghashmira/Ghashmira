@@ -1,16 +1,22 @@
-## Hi there 👋
+# GHASHMIRA
+### software development · robotics · problem solving
 
-<!--
-**Ghashmira/Ghashmira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I like understanding how things work — and finding ways to make them work better.
 
-Here are some ideas to get you started:
+Currently studying Computer Science, exploring the world of software development, and gradually finding my way into robotics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**AREAS OF INTEREST**
+
+`software engineering` / `robotics` / `automation` / `algorithms`
+
+**CURRENTLY EXPLORING**
+
+C++ · Data Structures & Algorithms · Git · GitHub
+
+**IN PROGRESS**
+
+Building projects, experimenting with ideas, and turning concepts into working code.
+
+---
+
+*Somewhere between logic and imagination.*
